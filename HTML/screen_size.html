@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Screen-Size</title>
+</head>
+
+<body>
+    <div class="parent">
+        <div class="class">
+            <h1>Lorem, ipsum dolor.</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore perspiciatis repudiandae ullam,
+                repellendus accusantium tenetur eveniet nostrum nesciunt voluptatum. Molestias.</p>
+            <button>Click</button>
+        </div>
+        <div class="class">
+            <h1>Lorem, ipsum dolor.</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore perspiciatis repudiandae ullam,
+                repellendus accusantium tenetur eveniet nostrum nesciunt voluptatum. Molestias.</p>
+            <button>Click</button>
+        </div>
+        <div class="class">
+            <h1>Lorem, ipsum dolor.</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore perspiciatis repudiandae ullam,
+                repellendus accusantium tenetur eveniet nostrum nesciunt voluptatum. Molestias.</p>
+            <button>Click</button>
+        </div>
+        <div class="class">
+            <h1>Lorem, ipsum dolor.</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore perspiciatis repudiandae ullam,
+                repellendus accusantium tenetur eveniet nostrum nesciunt voluptatum. Molestias.</p>
+            <button>Click</button>
+        </div>
+    </div>
+</body>
+
+</html>
+<style>
+    /* body {
+        background-color: goldenrod;
+        border: 2px solid black;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        grid-template-columns: (4,1fr);
+    } */
+    .parent {
+        border: 2px solid black;
+        padding: 10px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .child {
+        border: 2px solid black;
+        padding: 10px;
+        margin: 10px;
+    }
+
+    @media(max-width:920px) {
+
+        /* body {
+            background-color: blue;
+            border: 2px solid black;
+            padding: 10px;
+        } */
+        .parent {
+            border: 2px solid black;
+            padding: 10px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            justify-content: center;
+            align-items: center;
+
+        }
+    }
+
+    @media(max-width:500px) {
+
+        /* body {
+            background-color: aquamarine;
+        } */
+        .parent {
+            border: 2px solid black;
+            padding: 10px;
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            justify-content: center;
+            align-items: center;
+        }
+    }
+</style>
