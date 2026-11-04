@@ -1,0 +1,93 @@
+*{
+    background-color: rgb(223, 122, 213);
+}
+
+.doodle {
+  border: 2px solid black;
+  padding: 10px;
+}
+
+.upper {
+  border: 2px solid black;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  border: 2px solid black;
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  width: 20%;
+}
+
+nav {
+  border: 2px solid black;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.searchbar {
+  border: 2px solid black;
+  padding: 10px;
+  width: 65%;
+}
+
+.buttons {
+  border: 2px solid black;
+  padding: 10px;
+  display: flex;
+  width: 15%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.main {
+  border: 2px solid black;
+  padding: 10px;
+  margin-top: 10px;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.box1 {
+  border: 2px solid black;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.buttons1 {
+  border: 2px solid black;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 70%;
+}
+.image {
+  border: 2px solid black;
+  padding: 10px;
+}
+
+#Download{
+    background-color: rgb(80, 80, 224);
+}
+
+#SignIn{
+    background-color: white;
+    color: black;
+}
