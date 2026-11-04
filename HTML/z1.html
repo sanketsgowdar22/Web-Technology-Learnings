@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeisger-1</title>
+</head>
+<body>
+    <div class="parent">
+        <div class="left">
+            <div class="upper">
+                <div class="logo">
+                    <img src="https://zesiger.net/static/img/logo.webp" alt="Logo" style="height: 100%; width:100%;">
+                </div>
+                <div class="buttons">
+                    <nav>
+                        <button>French</button>
+                        <button>English</button>
+                    </nav>
+                </div>
+            </div>
+            <div class="middle">
+                <div class="box1">
+                    <h1>Websites and web apps, <br> made in Switzerland.</h1>
+                    <p>Drive through the world of Zesiger.net, from <br> the projects to the data centre in the hill.</p>
+                </div>
+                <div class="box2">
+                    <button style="background-color: blue; width: 50%;" id="button1">Start Driving 
+                        <h3 style="border: 1px solid rgb(238, 240, 242); border-radius: 10%; padding: 5px;">Enter</h3>
+                    </button>
+                    <button style="height: 67px; width: 50%; border: 2px solid black;">Browse without driving
+                    </button>
+                </div>
+                <div class="box3">
+                    <p>All set. Enjoy the drive!</p>
+                    <hr>
+                </div>
+                <div class="box4">
+                    <div class="b1">
+                        <p>Drive</p>
+                        <div class="b4">
+                            <button>W</button>
+                            <button>A</button>
+                            <button>S</button>
+                            <button>D</button>
+                        </div>
+                        <p>or arrow keys</p>
+                    </div>
+                    <div class="b2">
+                        <p>Follow the route</p>
+                        <p>The arrow at the <br>top shows the way</p>
+                    </div>
+                    <div class="b3">
+                        <p>Stop in the circle</p>
+                        <p style="border: 1px solid black; border-radius: 10%;">Enter</p>
+                        <p>opens the place</p>
+                    </div>
+                </div>
+            </div>
+            <div class="lower">
+                <div class="buttons2">
+                    <button>Legal Notice</button>
+                    <button>Privacy</button>
+                </div>
+                <div class="render">
+                    <p>Rendered live in your browser.</p>
+                </div>
+            </div>
+        </div>
+        <div class="right">
+        </div>
+    </div>
+</body>
+</html>
+<style>
+    .parent{
+        border: 2px solid black;
+        min-height: 100vh;
+        display: flex;
+        gap: 10px;
+        padding: 10px;
+    }
+    .left{
+        border: 2px solid black;
+        width: 40%;
+        padding: 10px;
+    }
+    .right{
+        border: 2px solid black;
+        width: 60%;
+    }
+    .upper{
+        border: 2px solid black;
+        margin-bottom: 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px;
+        gap: 10px;
+        margin-bottom: 50px;
+    }
+    .logo{
+        border: 2px solid black;
+        width: 25%;
+        padding: 10px;
+    }
+    .buttons{
+        border: 2px solid black;
+        width: 30%;
+        padding: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .middle{
+        border: 2px solid black;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .lower{
+        border: 2px solid black;
+        margin-top: 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px;
+    }
+    .box1{
+        border: 2px solid black;
+        padding: 10px;
+    }
+    .box2{
+        border: 2px solid black;
+        padding: 10px;
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+    }
+    .box3{
+        border: 2px solid black;
+        padding: 10px;
+    }
+    .box4{
+        border: 2px solid black;
+        padding: 10px;
+        display: flex;
+        justify-content: space-between;
+    }
+    #button1{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+    .b1{
+        border: 2px solid black;
+        padding: 10px;
+        display: felx;
+        flex-direction: column;
+        gap: 5px;
+        align-items: center;
+        justify-content: start;
+    }
+    .b2{
+        border: 2px solid black;
+        padding: 10px;
+        display: felx;
+        flex-direction: column;
+        gap: 5px;
+        align-items: center;
+        justify-content: start;
+    }
+    .b3{
+        border: 2px solid black;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        /* align-items: center; */
+        justify-content: start;
+    }
+    .b4{
+        /* border: 2px solid black; */
+        padding: 10px; 
+        display: felx;
+        justify-content: space-between;
+        align-items: center;
+        /* line-height: 1px; */
+    }
+    .buttons2{
+        border: 2px solid black;
+        padding: 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 30%;
+    }
+    .render{
+        border: 2px solid black;
+        padding: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+</style>
+
