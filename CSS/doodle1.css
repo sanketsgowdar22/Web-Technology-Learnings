@@ -1,0 +1,84 @@
+.doodle {
+  border: 2px solid black;
+  padding: 10px;
+}
+
+.upper {
+  border: 2px solid black;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  border: 2px solid black;
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  width: 20%;
+}
+nav {
+  border: 2px solid black;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.searchbar {
+  border: 2px solid black;
+  padding: 10px;
+  width: 65%;
+}
+
+.buttons {
+  border: 2px solid black;
+  padding: 10px;
+  display: flex;
+  width: 15%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.main {
+  border: 2px solid black;
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  min-height: 80vh;
+}
+
+.left1 {
+  border: 2px solid black;
+  padding: 10px;
+  width: 55%;
+}
+
+.right1 {
+  border: 2px solid black;
+  padding-inline: 40px;
+  width: 45%;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+
+.box1 {
+  border: 2px solid black;
+  padding: 10px;
+}
+
+.buttons1 {
+  border: 2px solid black;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%;
+  gap: 10px;
+}
