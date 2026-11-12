@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition and Hover</title>
+</head>
+
+<body>
+    <!-- <button>Click</button> -->
+    <div>
+        <div id="div1">1.</div>
+        <div id="div2">2.</div>
+        <div id="div3">3.</div>
+        <div id="div4">4.</div>
+    </div>
+</body>
+
+</html>
+<style>
+    /* button{
+        border: 2px soli black;
+        border-radius: 10%;
+        padding: 10px;
+        background-color: black;
+        color: white;
+        border-radius: 10%;
+        transition: color 2s, background-color 2s;
+    }
+
+    button:hover{
+        background-color: white;
+        color: black;
+        border-radius: 10%;
+    } */
+
+    div {
+        border: 2px solid black;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        /* background-color: aqua; */
+        /* transition: border-radius 2s, background-color 2s; */
+        /* height: 100px; */
+        /* width: 100px; */
+    }
+
+    /* div:hover {
+        border-radius: 100%;
+        background-color: aquamarine;
+    } */
+
+    #div1{
+        border:2px solid black;
+        background-color: gold;
+        border-radius: 10px;
+        height: 20px;
+        width: 50%;
+        transition: width 2s ease;
+    }
+     #div2{
+        border:2px solid black;
+        background-color: rgb(104, 96, 218);
+        border-radius: 10px;
+        height: 20px;
+        width: 50%;
+        transition: width 2s ease-in;
+    }
+     #div3{
+        border:2px solid black;
+        background-color: rgb(230, 79, 212);
+        border-radius: 10px;
+        height: 20px;
+        width: 50%;
+        transition: width 2s ease-out;
+    }
+     #div4{
+        border:2px solid black;
+        background-color: rgb(24, 210, 145);
+        border-radius: 10px;
+        height: 20px;
+        width: 50%;
+        transition: width 2s ease-in-out;
+    }
+
+    #div1:hover{
+        width: 80%;
+    }
+    #div2:hover{
+        width: 80%;
+    }
+    #div3:hover{
+        width: 80%;
+    }
+    #div4 :hover{
+        width: 80%;
+    }
+</style>
