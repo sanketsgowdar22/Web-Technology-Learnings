@@ -1,0 +1,237 @@
+.upper {
+  border: 2px solid black;
+  padding: 10px;
+  display: flex;
+  /* justify-content: space-between; */
+  gap: 10px;
+  align-items: center;
+  /* background-color: grey; */
+}
+.logo {
+  border: 2px solid black;
+  padding: 10px;
+  width: 30%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.nav-bar {
+  border: 2px solid black;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  width: 70%;
+}
+nav {
+  border: 2px solid black;
+  display: flex;
+  /* gap: 10px; */
+  justify-content: space-between;
+}
+.buttons {
+  border: 2px solid black;
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+  width: 30%;
+  align-items: center;
+  justify-content: space-between;
+}
+li {
+  display: flex;
+  gap: 100px;
+  justify-content: space-between;
+}
+#cart-button {
+  width: 20%;
+}
+#order-button {
+  width: 70%;
+  border: 2px solid black;
+  border-radius: 10px;
+  padding: 10px;
+}
+.main {
+  border: 2px solid black;
+  padding: 10px;
+  display: flex;
+  justify-content: start;
+  margin-top: 10px;
+}
+#Explore-Menu {
+  border: 2px solid black;
+  padding: 10px;
+  border-radius: 10px;
+}
+.left {
+  border: 2px solid black;
+  padding: 10px;
+  width: 50%;
+}
+.popular {
+  border: 2px solid black;
+  padding: 10px;
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.items {
+  border: 2px solid black;
+  padding: 10px;
+  margin-top: 10px;
+  width: 80%;
+}
+.box1 {
+  border: 2px solid black;
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+}
+.box2 {
+  border: 2px solid black;
+  padding: 10px;
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+}
+#Add-to-cart {
+  width: 50%;
+  border: 2px solid black;
+  border-radius: 10px;
+}
+.b1 {
+  border: 2px solid black;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 25%;
+}
+
+@media (max-width:920px) {
+    .upper {
+        border: 2px solid black;
+        padding: 10px;
+        display: flex;
+        max-width: 100%;
+        gap: 10px;
+        align-items: center;
+    }
+    .logo {
+        border: 2px solid black;
+        padding: 10px;
+        max-width: 30%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .nav-bar {
+        border: 2px solid black;
+        padding: 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        max-width: 70%;
+    }
+    nav {
+        border: 2px solid black;
+        display: flex;
+        /* gap: 10px; */
+        justify-content: space-between;
+    }
+    .buttons {
+        border: 2px solid black;
+        padding: 10px;
+        display: flex;
+        gap: 10px;
+        width: 30%;
+        align-items: center;
+        justify-content: space-between;
+    }
+    li {
+        display: flex;
+        gap: 100px;
+        justify-content: space-between;
+    }
+    #cart-button {
+        width: 20%;
+    }
+    #order-button {
+        width: 70%;
+        border: 2px solid black;
+        border-radius: 10px;
+        padding: 10px;
+    }
+    .main {
+        border: 2px solid black;
+        padding: 10px;
+        display: flex;
+        justify-content: start;
+        margin-top: 10px;
+    }
+    #Explore-Menu {
+        border: 2px solid black;
+        padding: 10px;
+        border-radius: 10px;
+    }
+    .left {
+        border: 2px solid black;
+        padding: 10px;
+        width: 50%;
+    }
+    .popular {
+        border: 2px solid black;
+        padding: 10px;
+        margin-top: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .items {
+        border: 2px solid black;
+        padding: 10px;
+        margin-top: 10px;
+        width: 80%; 
+    }
+    .box1 {
+        border: 2px solid black;
+        padding: 10px;
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+        gap: 10px;
+
+    }
+    .box2 {
+        border: 2px solid black;
+        padding: 10px;
+        margin-top: 10px;
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+        justify-content: space-between;
+        align-items: center;
+
+    }
+    #Add-to-cart {
+        width: 50%;
+        border: 2px solid black;
+        border-radius: 10px;
+    }
+    .b1 {
+        border: 2px solid black;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 25%;
+    }
+}
