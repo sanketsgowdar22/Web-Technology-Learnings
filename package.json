@@ -1,0 +1,21 @@
+{
+  "name": "html",
+  "version": "1.0.0",
+  "description": "Welcome to **Web Technology Learnings**! This repository contains my practice programs, code examples, and learning exercises related to web development.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sanketsgowdar22/Web-Technology-Learnings.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sanketsgowdar22/Web-Technology-Learnings/issues"
+  },
+  "homepage": "https://github.com/sanketsgowdar22/Web-Technology-Learnings#readme"
+}
